@@ -1,0 +1,40 @@
+body{
+    background-color: hsl(212, 45%, 89%);
+}
+.container{
+        display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.whitebox{
+
+    width:260px;
+    height:fit-content;
+    border-radius:15px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15)
+}
+.qrcode{
+    width: 90%;
+    height: 90%;
+    padding:10px 10px 0 12px;
+    border-radius:15px;
+
+}
+.description{
+    padding:0 20px;
+    font-family: "Outfit";
+    text-align: center;
+
+}
+.bold{
+    font-weight: 700;
+    font-size:18px;
+}
+.bottomtext{
+    font-size:13px;
+    color:hsl(216, 15%, 48%);
+    font-weight:400;
+    padding:0 0 20px 0
+}
